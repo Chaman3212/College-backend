@@ -1,0 +1,8 @@
+ {
+    "Id":101,
+    "Name":"chirag",
+    "Age":112,
+    "tech_stack":["html","css","javascript","python","c"],
+    "isActive":true,
+    "isPlaced":null
+}
