@@ -23,6 +23,7 @@ app.get('/get-cookie',(req,res)=>{
 
 
     res.send(req.cookies);
+    
 })
 
 app.get('/get-cookie',(req,res)=>{
